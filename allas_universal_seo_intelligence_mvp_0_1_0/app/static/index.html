@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08111f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ALL'AS SEO">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/static/all-as-logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/all-as-logo.svg">
+  <title>ALL'AS Universal SEO Intelligence</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="brand">
+      <img src="/static/all-as-logo.svg" alt="ALL'AS logo">
+      <div>
+        <p class="eyebrow">Evidence-first analyzer</p>
+        <h1>ALL'AS SEO Intelligence</h1>
+      </div>
+      <button id="installButton" class="install" hidden>Install app</button>
+    </header>
+
+    <section class="panel analyzer" aria-labelledby="analyzerTitle">
+      <div>
+        <p class="eyebrow">Public page analysis</p>
+        <h2 id="analyzerTitle">Analyze one URL</h2>
+      </div>
+      <form id="analysisForm">
+        <label for="urlInput">Website URL</label>
+        <div class="form-row">
+          <input id="urlInput" name="url" type="url" inputmode="url" autocomplete="url"
+                 placeholder="https://example.com" required maxlength="2048">
+          <button type="submit" id="analyzeButton">Analyze</button>
+        </div>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="results" class="results" hidden>
+      <div class="score-card panel">
+        <p class="eyebrow">Heuristic score</p>
+        <div class="score" id="score">0</div>
+        <p id="scoreNote"></p>
+      </div>
+
+      <div class="panel">
+        <p class="eyebrow">Page evidence</p>
+        <dl id="metadata"></dl>
+      </div>
+
+      <div class="panel">
+        <p class="eyebrow">Structure</p>
+        <dl id="structure"></dl>
+      </div>
+
+      <div class="panel recommendations">
+        <p class="eyebrow">Recommendations</p>
+        <div id="recommendations"></div>
+      </div>
+    </section>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

@@ -30,6 +30,8 @@ Open `http://127.0.0.1:8000/docs` and POST `/api/analyze` with:
 {"url":"https://example.com"}
 ```
 
+Open `http://127.0.0.1:8000/` for the responsive application shell. It is installable as a PWA on mobile and desktop browsers. iOS, Android, Windows, macOS, and Linux users install it through their browser's “Add to Home Screen” or “Install app” flow. This is a single web app surface, not separate native binaries.
+
 Run tests with `pytest`.
 
 ## Security notes
